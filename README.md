@@ -1,41 +1,103 @@
-# Diabetes Prediction Using Logistic Regression
+readme: |
+  # Diabetes Prediction Using Logistic Regression
 
-This repository contains my contribution to a group Machine Learning project, where I developed a Logistic Regression model to predict whether a patient has diabetes using medical diagnostic data. 
+  This repository contains my contribution to a group Machine Learning project focused on predicting diabetes using medical diagnostic data. I implemented the Logistic Regression model, including preprocessing, class imbalance handling, evaluation, and documentation.
 
-The project uses the PIMA Diabetes dataset with additional preprocessing and class-balancing to improve performance.
+  ---
 
----
+  ## Objective
+  Develop a machine learning classifier to predict whether a patient has diabetes based on key medical features.
 
-## Objectives
-- Build a binary classification model to detect diabetes
-- Apply preprocessing and feature selection
-- Evaluate performance using multiple classification metrics
-- Visualize results including confusion matrix and ROC-AUC
+  ---
 
----
+  ## My Contribution
+  - Data preprocessing and feature engineering
+  - Train-test split with reproducibility
+  - Logistic Regression model implementation
+  - Class imbalance handling using model tuning
+  - Performance evaluation using:
+    - Accuracy
+    - Precision, Recall, F1-Score
+    - Confusion Matrix
+    - ROC-AUC
+  - Documentation and result interpretation
 
-## My Contribution
-✔ Logistic Regression model development  
-✔ Preprocessing and train-test split  
-✔ Performance evaluation and reporting  
-✔ Class imbalance handling  
-✔ Confusion matrix and ROC-AUC analysis  
+  ---
 
----
+  ## Dataset
+  - Original: PIMA Diabetes Dataset
+  - Preprocessed dataset is included as:
+    - `preprocessed_dataset.csv`
+    - `diabetes.csv` (raw dataset also included for reference)
 
-## Technologies & Libraries
-- Python 3.10+
-- Jupyter Notebook
-- pandas, NumPy
-- scikit-learn
-- Matplotlib / Seaborn
+  Target variable:
+    Diabetes_binary (1 = Diabetic, 0 = Non-Diabetic)
 
----
+  ---
 
-## Dataset
-- **Source:** PIMA Diabetes dataset
-- **Files Included:**
-  - `diabetes.csv` (raw dataset)
-  - `preprocessed_dataset.csv` (cleaned and engineered features)
+  ## Final Model Results
+  (Logistic Regression with Class Balance & Tuning)
 
-Target column:
+  | Metric     | Score   |
+  |------------|---------|
+  | Accuracy   | 0.8345  |
+  | Precision  | 0.8352  |
+  | Recall     | 0.8436  |
+  | F1-Score   | 0.8397  |
+  | ROC-AUC    | 0.8343  |
+
+  Confusion Matrix:
+    [[5553 1179],
+     [1107 5973]]
+
+  These results indicate a strong ability to predict diabetic patients, especially due to high recall performance.
+
+  ---
+
+  ## Tools & Technologies
+  - Python (Jupyter Notebook)
+  - pandas, NumPy
+  - scikit-learn (Logistic Regression + Metrics)
+  - Matplotlib / Seaborn
+
+  ---
+
+  ## Project Structure
+  .
+  ├── Logistic_Regression.ipynb
+  ├── diabetes.csv
+  ├── preprocessed_dataset.csv
+  └── README.md
+
+  (A `/results` directory may be added later for plots and visuals)
+
+  ---
+
+  ## How to Run
+  1. Clone repository:
+     git clone https://github.com/Nadeesha-D-Shalom/Diabetes-Prediction-Logistic-Regression.git
+
+  2. Install dependencies:
+     pip install -r requirements.txt
+
+  3. Run the notebook:
+     jupyter notebook Logistic_Regression.ipynb
+
+  ---
+
+  ## Future Enhancements
+  - Add hyperparameter optimization (GridSearchCV / RandomizedSearchCV)
+  - Compare against other ML models (Random Forest, XGBoost, LightGBM)
+  - Deploy the model as a web application (Flask / Streamlit)
+  - Add visualizations such as ROC curves and confusion matrix images
+
+  ---
+
+  ## Author
+  **Nadeesha D. Shalom**  
+  Machine Learning & Software Engineering Undergraduate  
+  SLIIT – Sri Lanka Institute of Information Technology
+
+  ---
+
+  If you found this repository helpful, feel free to star it.
