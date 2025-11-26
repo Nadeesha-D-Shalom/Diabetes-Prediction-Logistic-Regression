@@ -1,34 +1,41 @@
-# Diabetes Prediction — Logistic Regression
+# Diabetes Prediction Using Logistic Regression
 
-Predict whether a patient has diabetes using health diagnostic data (PIMA dataset) with Logistic Regression.
+This repository contains my contribution to a group Machine Learning project, where I developed a Logistic Regression model to predict whether a patient has diabetes using medical diagnostic data. 
 
-## Features
-- Data preprocessing & cleaning  
-- Logistic Regression model training  
-- Model evaluation (accuracy, precision, recall, F1-score, confusion matrix)  
-- Exploratory data analysis & visualizations  
+The project uses the PIMA Diabetes dataset with additional preprocessing and class-balancing to improve performance.
 
-## How to run
-1. Clone repository  
-2. Install dependencies: pip install -r requirements.txt  
-3. Open `Logistic_Regression.ipynb` and run all cells  
-4. (Optional) Inspect generated result images  
+---
+
+## Objectives
+- Build a binary classification model to detect diabetes
+- Apply preprocessing and feature selection
+- Evaluate performance using multiple classification metrics
+- Visualize results including confusion matrix and ROC-AUC
+
+---
+
+## My Contribution
+✔ Logistic Regression model development  
+✔ Preprocessing and train-test split  
+✔ Performance evaluation and reporting  
+✔ Class imbalance handling  
+✔ Confusion matrix and ROC-AUC analysis  
+
+---
+
+## Technologies & Libraries
+- Python 3.10+
+- Jupyter Notebook
+- pandas, NumPy
+- scikit-learn
+- Matplotlib / Seaborn
+
+---
 
 ## Dataset
-Original dataset: PIMA diabetes dataset (public).  
-CSV included for convenience.  
+- **Source:** PIMA Diabetes dataset
+- **Files Included:**
+  - `diabetes.csv` (raw dataset)
+  - `preprocessed_dataset.csv` (cleaned and engineered features)
 
-## Results
-- Accuracy: XX.X%  
-- Precision: XX.X%  
-- Recall: XX.X%  
-- F1-score: XX.X%  
-
-## My contribution
-- Entire ML pipeline (preprocessing → modeling → evaluation)  
-- Documentation & analysis  
-
-## Technologies
-- Python, pandas, NumPy, scikit-learn  
-- Matplotlib / Seaborn  
-- Jupyter Notebook  
+Target column:
